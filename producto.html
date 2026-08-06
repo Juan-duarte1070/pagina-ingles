@@ -318,6 +318,99 @@ justify-content:center;
 
 }
 
+/* PAYMENT METHODS SECTION */
+.payment-section {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.payment-section h3 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.payment-section p.sub-text {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 16px;
+}
+
+.payment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    background: #fafafa;
+}
+
+.payment-option:hover {
+    border-color: #93c5fd;
+    background: #f0f9ff;
+}
+
+.payment-option input[type="radio"] {
+    accent-color: #2563eb;
+    width: 18px;
+    height: 18px;
+}
+
+.payment-option-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.payment-option-info .title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.payment-option-info .desc {
+    font-size: 11px;
+    color: #64748b;
+}
+
+.payment-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 14px;
+    border-top: 1px dashed #e2e8f0;
+}
+
+.payment-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #475569;
+    font-weight: 500;
+}
+
+@media(max-width: 600px) {
+    .payment-grid {
+        grid-template-columns: 1fr;
+    }
+}
 </style>
 
 </head>
@@ -367,7 +460,58 @@ FlexiLight Pro is the perfect desk lamp for students and professionals.
 Its innovative modular base lets you customize your workspace with interchangeable accessories,
 adjustable lighting, and USB charging built right in.
 </p>
+<!-- PAYMENT METHODS SECTION -->
+<div class="payment-section">
+    <h3>💳 Select Payment Method</h3>
+    <p class="sub-text">Choose your preferred secure payment option at checkout:</p>
 
+    <div class="payment-grid">
+        <label class="payment-option">
+            <input type="radio" name="payment_method" value="card" checked>
+            <div class="payment-option-info">
+                <span class="title">Credit / Debit Card</span>
+                <span class="desc">Visa, Mastercard, American Express</span>
+            </div>
+        </label>
+
+        <label class="payment-option">
+            <input type="radio" name="payment_method" value="pse">
+            <div class="payment-option-info">
+                <span class="title">PSE / Bank Transfer</span>
+                <span class="desc">Direct debit from local bank accounts</span>
+            </div>
+        </label>
+
+        <label class="payment-option">
+            <input type="radio" name="payment_method" value="cash">
+            <div class="payment-option-info">
+                <span class="title">Cash on Delivery</span>
+                <span class="desc">Pay when you receive your order</span>
+            </div>
+        </label>
+
+        <label class="payment-option">
+            <input type="radio" name="payment_method" value="paypal">
+            <div class="payment-option-info">
+                <span class="title">PayPal / Digital Wallet</span>
+                <span class="desc">Fast & secure international payment</span>
+            </div>
+        </label>
+    </div>
+
+    <!-- Security Badges -->
+    <div class="payment-icons">
+        <div class="payment-badge">
+            <span class="payment-badge-icon">🔒</span> 256-Bit SSL Encrypted
+        </div>
+        <div class="payment-badge">
+            <span class="payment-badge-icon">⚡</span> Instant Approval
+        </div>
+        <div class="payment-badge">
+            <span class="payment-badge-icon">🛡️</span> Buyer Protection
+        </div>
+    </div>
+</div>
 <div class="buttons">
 <button class="buy">Buy Now</button>
 <a class="back" href="index.html">Back to Home</a>
