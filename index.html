@@ -3,408 +3,56 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FlexiLight Pro</title>
-
+<title>FeastSync Hub</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
 <style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
-}
-
-body{
-background:#f8fafc;
-color:#1e293b;
-}
-
-/* HEADER */
-
-header{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:20px 8%;
-background:#ffffff;
-box-shadow:0 2px 15px rgba(0,0,0,.08);
-position:sticky;
-top:0;
-z-index:100;
-}
-
-.logo{
-display:flex;
-align-items:center;
-gap:12px;
-}
-
-.logo-icon{
-width:50px;
-height:50px;
-border-radius:15px;
-background:linear-gradient(135deg,#2563eb,#38bdf8);
-display:flex;
-justify-content:center;
-align-items:center;
-color:white;
-font-weight:bold;
-font-size:20px;
-box-shadow:0 10px 20px rgba(37,99,235,.3);
-}
-
-.logo-text h2{
-font-size:24px;
-color:#2563eb;
-margin:0;
-line-height:20px;
-}
-
-.logo-text span{
-font-size:11px;
-letter-spacing:3px;
-color:#64748b;
-}
-
-nav{
-display:flex;
-gap:30px;
-}
-
-nav a{
-text-decoration:none;
-color:#334155;
-font-weight:500;
-transition:.3s;
-}
-
-nav a:hover{
-color:#2563eb;
-}
-
-.search-box input{
-padding:10px 15px;
-border-radius:30px;
-border:1px solid #d1d5db;
-outline:none;
-width:220px;
-}
-
-/* HERO */
-
-.hero{
-display:flex;
-justify-content:center;
-align-items:center;
-padding:70px 8%;
-gap:50px;
-}
-
-.hero h1{
-font-size:55px;
-margin-bottom:20px;
-line-height:65px;
-}
-
-.hero h1 span{
-color:#2563eb;
-}
-
-.hero p{
-font-size:18px;
-line-height:32px;
-margin-bottom:30px;
-color:#64748b;
-}
-
-.buttons{
-display:flex;
-gap:20px;
-}
-
-.learn{
-background:white;
-color:#2563eb;
-border:2px solid #2563eb;
-padding:15px 35px;
-border-radius:50px;
-cursor:pointer;
-font-size:17px;
-text-decoration:none;
-display:inline-block;
-}
-
-/* PRODUCT CARD */
-
-.product-card{
-display:block;
-width:100%;
-max-width:380px;
-background:white;
-border-radius:20px;
-box-shadow:0 20px 40px rgba(0,0,0,.15);
-text-decoration:none;
-color:inherit;
-overflow:hidden;
-border:1px solid #e2e8f0;
-transition:.3s;
-}
-
-.product-card:hover{
-transform:translateY(-8px);
-box-shadow:0 25px 45px rgba(37,99,235,.25);
-border-color:#2563eb;
-}
-
-.product-card img{
-width:100%;
-display:block;
-}
-
-.product-card-body{
-padding:22px 25px 25px;
-}
-
-.product-card-body h3{
-font-size:20px;
-margin-bottom:6px;
-}
-
-.product-card-body .tag{
-display:inline-block;
-font-size:12px;
-letter-spacing:1px;
-color:#2563eb;
-background:#eff6ff;
-padding:4px 10px;
-border-radius:20px;
-margin-bottom:10px;
-font-weight:600;
-}
-
-.product-card-body .price{
-font-size:30px;
-font-weight:bold;
-color:#059669;
-margin:10px 0 12px;
-}
-
-.product-card-body .cta-line{
-display:flex;
-justify-content:space-between;
-align-items:center;
-color:#2563eb;
-font-weight:600;
-}
-
-.product-card-body .cta-line .arrow{
-transition:.3s;
-}
-
-.product-card:hover .cta-line .arrow{
-transform:translateX(6px);
-}
-
-/* FEATURES */
-
-.features{
-padding:80px 8%;
-background:white;
-}
-
-.features-title{
-text-align:center;
-font-size:40px;
-margin-bottom:50px;
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:25px;
-}
-
-.card{
-background:#f8fafc;
-padding:30px;
-border-radius:20px;
-transition:.3s;
-border:1px solid #e2e8f0;
-}
-
-.card:hover{
-transform:translateY(-8px);
-box-shadow:0 15px 25px rgba(0,0,0,.1);
-}
-
-.icon{
-font-size:40px;
-margin-bottom:15px;
-}
-
-.card h3{
-margin-bottom:15px;
-}
-
-/* PRODUCT INFO */
-
-.info{
-padding:80px 8%;
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:30px;
-background:#eff6ff;
-}
-
-.box{
-background:white;
-padding:25px;
-border-radius:15px;
-text-align:center;
-}
-
-.box h4{
-color:#2563eb;
-margin-bottom:10px;
-}
-
-/* CTA */
-
-.cta{
-padding:80px 8%;
-text-align:center;
-background:#2563eb;
-color:white;
-}
-
-.cta h2{
-font-size:42px;
-margin-bottom:20px;
-}
-
-.cta p{
-font-size:18px;
-margin-bottom:30px;
-}
-
-.cta button{
-padding:15px 40px;
-border:none;
-background:white;
-color:#2563eb;
-font-size:18px;
-border-radius:50px;
-cursor:pointer;
-font-weight:bold;
-}
-
-/* FOOTER */
-
-footer{
-background:#0f172a;
-color:white;
-padding:40px;
-text-align:center;
-}
-
-footer p{
-margin:8px 0;
-}
-
-@media(max-width:900px){
-
-.hero{
-grid-template-columns:1fr;
-text-align:center;
-}
-
-.hero h1{
-font-size:42px;
-line-height:50px;
-}
-
-.buttons{
-justify-content:center;
-}
-
-header{
-flex-direction:column;
-gap:20px;
-}
-
-nav{
-flex-wrap:wrap;
-justify-content:center;
-}
-
-}
-
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f8fafc;color:#1e293b}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:#fff;box-shadow:0 2px 15px rgba(0,0,0,.08);position:sticky;top:0;z-index:100}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:50px;height:50px;border-radius:15px;background:linear-gradient(135deg,#2563eb,#38bdf8);display:flex;justify-content:center;align-items:center;color:#fff;font-weight:bold;font-size:16px;box-shadow:0 10px 20px rgba(37,99,235,.3)}
+.logo-text h2{font-size:24px;color:#2563eb;line-height:20px}.logo-text span{font-size:11px;letter-spacing:3px;color:#64748b}
+nav{display:flex;gap:30px}nav a{text-decoration:none;color:#334155;font-weight:500}nav a:hover{color:#2563eb}
+.search-box input{padding:10px 15px;border-radius:30px;border:1px solid #d1d5db;outline:none;width:220px}
+.hero{display:flex;justify-content:center;align-items:center;padding:70px 8%;gap:50px}
+.hero-copy{max-width:650px}.hero h1{font-size:55px;margin-bottom:20px;line-height:65px}.hero h1 span{color:#2563eb}
+.hero p{font-size:18px;line-height:32px;margin-bottom:30px;color:#64748b}
+.product-card{display:block;width:100%;max-width:380px;background:#fff;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.15);text-decoration:none;color:inherit;overflow:hidden;border:1px solid #e2e8f0;transition:.3s}
+.product-card:hover{transform:translateY(-8px);box-shadow:0 25px 45px rgba(37,99,235,.25);border-color:#2563eb}
+.product-card img{width:100%;display:block}.product-card-body{padding:22px 25px 25px}
+.tag{display:inline-block;font-size:12px;letter-spacing:1px;color:#2563eb;background:#eff6ff;padding:4px 10px;border-radius:20px;margin-bottom:10px;font-weight:600}
+.product-card-body h3{font-size:20px;margin-bottom:6px}.price{font-size:30px;font-weight:bold;color:#059669;margin:10px 0 12px}
+.cta-line{display:flex;justify-content:space-between;align-items:center;color:#2563eb;font-weight:600}
+.features{padding:80px 8%;background:#fff}.features-title{text-align:center;font-size:40px;margin-bottom:50px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}.card{background:#f8fafc;padding:30px;border-radius:20px;border:1px solid #e2e8f0;transition:.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 15px 25px rgba(0,0,0,.1)}.icon{font-size:40px;margin-bottom:15px}.card h3{margin-bottom:15px}
+.cta{padding:80px 8%;text-align:center;background:#2563eb;color:#fff}.cta h2{font-size:42px;margin-bottom:20px}.cta p{font-size:18px;margin-bottom:30px}
+.cta a{display:inline-block;padding:15px 40px;background:#fff;color:#2563eb;font-size:18px;border-radius:50px;text-decoration:none;font-weight:bold}
+footer{background:#0f172a;color:#fff;padding:40px;text-align:center}footer p{margin:8px 0}
+@media(max-width:900px){.hero{flex-direction:column;text-align:center}.hero h1{font-size:42px;line-height:50px}header{flex-direction:column;gap:20px}nav{flex-wrap:wrap;justify-content:center}}
 </style>
-
 </head>
-
 <body>
-
 <header>
-
-<div class="logo">
-    <div class="logo-icon">FL</div>
-    <div class="logo-text">
-        <h2>FlashLink</h2>
-        <span>SMART LIGHTING</span>
-    </div>
-</div>
-
-<nav>
-<a href="#">Home</a>
-<a href="#">Shop</a>
-<a href="#">Features</a>
-<a href="#">Support</a>
-<a href="#">Contact</a>
-</nav>
-
-<div class="search-box">
-<input type="text" placeholder="Search products...">
-</div>
-
+<div class="logo"><div class="logo-icon">FS</div><div class="logo-text"><h2>FeastSync</h2><span>SMART PET NUTRITION</span></div></div>
+<nav><a href="index.html">Home</a><a href="producto.html">Shop</a><a href="producto.html#features">Features</a><a href="#">Support</a><a href="#">Contact</a></nav>
+<div class="search-box"><input type="text" placeholder="Search products..."></div>
 </header>
 
 <section class="hero">
-
 <a class="product-card" href="producto.html">
-<img src="img/lampara.png" alt="FlexiLight Pro">
+<img src="img/comedorcat.png" alt="FeastSync Hub">
 <div class="product-card-body">
-<span class="tag">SMART DESK LAMP</span>
-<h3>FlexiLight Pro</h3>
-<div class="price">COP $249,900</div>
-<div class="cta-line">
-<span>View product</span>
-<span class="arrow">&rarr;</span>
-</div>
+<span class="tag">BIOMETRIC FEEDING TECH</span>
+<h3>FeastSync Hub</h3>
+<div class="price">COP $429,900</div>
+<div class="cta-line"><span>View product</span><span>&rarr;</span></div>
 </div>
 </a>
-
 </section>
 
+<section class="cta"><h2>Upgrade Your Pet's Daily Health</h2><p>Smart portions, zero food stealing, total peace of mind.</p><a href="producto.html">Order Now</a></section>
 
-
-<footer>
-
-<h3>Customer Service</h3>
-
-<p>📧 support@flexilightpro.com</p>
-
-<p>📞 +57 300 123 4567</p>
-
-<p>💬 Live Chat Available 24/7</p>
-
-<br>
-
-<p>© 2026 FlexiLight Pro. All Rights Reserved.</p>
-
-</footer>
-
+<footer><h3>Customer Service</h3><p>📧 support@feastsync.com</p><p>📞 +57 300 123 4567</p><p>💬 Live Chat Available 24/7</p><br><p>© 2026 FeastSync. All Rights Reserved.</p></footer>
 </body>
 </html>
